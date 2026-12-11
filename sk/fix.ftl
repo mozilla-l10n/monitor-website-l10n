@@ -46,7 +46,6 @@ high-risk-breach-summary =
     { $num_breaches ->
         [one] Údaj sa objavil v { $num_breaches } úniku údajov:
         [few] Údaj sa objavil v { $num_breaches } únikoch údajov:
-        [many] Údaj sa objavil v { $num_breaches } únikoch údajov:
        *[other] Údaj sa objavil v { $num_breaches } únikoch údajov:
     }
 # Variables
@@ -63,7 +62,6 @@ high-risk-breach-estimated-time =
     { $estimated_time ->
         [one] Odhadovaný čas: viac ako { $estimated_time } minúta
         [few] Odhadovaný čas: viac ako { $estimated_time } minúty
-        [many] Odhadovaný čas: viac ako { $estimated_time } minút
        *[other] Odhadovaný čas: viac ako { $estimated_time } minút
     }
 high-risk-breach-credit-card-title = Číslo vašej kreditnej karty bolo odhalené
@@ -111,7 +109,6 @@ security-recommendation-phone-summary =
     { $num_breaches ->
         [one] Vaše telefónne číslo bolo odhalené pri { $num_breaches } úniku údajov:
         [few] Vaše telefónne číslo bolo odhalené pri { $num_breaches } únikoch údajov:
-        [many] Vaše telefónne číslo bolo odhalené pri { $num_breaches } únikoch údajov:
        *[other] Vaše telefónne číslo bolo odhalené pri { $num_breaches } únikoch údajov:
     }
 security-recommendation-phone-description = Bohužiaľ toto nie je možné vyriešiť. Existujú však kroky, ktoré môžete podniknúť, aby ste zostali v bezpečí.
@@ -123,7 +120,6 @@ security-recommendation-email-summary =
     { $num_breaches ->
         [one] Vaša e‑mailová adresa bola odhalená pri { $num_breaches } úniku údajov:
         [few] Vaša e‑mailová adresa bola odhalená pri { $num_breaches } únikoch údajov:
-        [many] Vaša e‑mailová adresa bola odhalená pri { $num_breaches } únikoch údajov:
        *[other] Vaša e‑mailová adresa bola odhalená pri { $num_breaches } únikoch údajov:
     }
 security-recommendation-email-description = Bohužiaľ toto nie je možné vyriešiť. Existujú však kroky, ktorými sa môžete chrániť.
@@ -137,7 +133,6 @@ security-recommendation-ip-summary =
     { $num_breaches ->
         [one] Vaša IP adresa bola odhalená pri { $num_breaches } úniku údajov:
         [few] Vaša IP adresa bola odhalená pri { $num_breaches } únikoch údajov:
-        [many] Vaša IP adresa bola odhalená pri { $num_breaches } únikoch údajov:
        *[other] Vaša IP adresa bola odhalená pri { $num_breaches } únikoch údajov:
     }
 security-recommendation-ip-description = Vaša IP adresa presne určuje vašu polohu a poskytovateľa internetových služieb. Hackeri môžu tieto informácie použiť na nájdenie vašej polohy alebo na pokus o pripojenie k vašim zariadeniam.
