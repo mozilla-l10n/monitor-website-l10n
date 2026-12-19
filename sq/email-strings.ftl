@@ -85,6 +85,11 @@ email-breach-alert-all-next-steps-button-dashboard = Kaloni te Pulti
 
 ## Breach alert redesigned strings
 
+# $company-name is the name of the company/site that was breached.
+email-breach-alert-all-hero-heading-1 = Hollësi shkeljeje të dhënash të { $company-name }
+# $company-name is the name of the company/site that was breached.
+# $breach-date is the date of the breach.
+email-breach-alert-all-lead-1 = { -brand-mozilla-monitor } gjeti hollësi tuajat në një shkelje të dhënash të { $company-name } më { $breach-date }. Po e merrni këtë sinjalizim ngaqë jeni regjistruar për <link_to_settings>njoftime shkeljesh</link_to_settings>.
 email-breach-alert-all-source-title-1 = Hollësi shkeljeje
 email-breach-alert-company = Shoqëri:
 email-breach-alert-date-of-breach = Datë e shkeljes:
