@@ -82,3 +82,17 @@ email-breach-alert-all-data-points-title = Të dhënat tuaja të ekspozuara:
 email-breach-alert-all-next-steps-lead = Do t’ju udhëheqim hap pas hapi se si ta zgjidhni këtë cenim të dhënash.
 email-breach-alert-all-next-steps-cta-label = Le t’ia fillojmë
 email-breach-alert-all-next-steps-button-dashboard = Kaloni te Pulti
+
+## Breach alert redesigned strings
+
+email-breach-alert-all-source-title-1 = Hollësi shkeljeje
+email-breach-alert-company = Shoqëri:
+email-breach-alert-date-of-breach = Datë e shkeljes:
+email-breach-alert-info-exposed = Informacion i juaji i ekspozuar:
+email-breach-alert-next-steps = Hapat pasues
+email-breach-alert-next-steps-description = <sign_in_link>Bëni hyrjen</sign_in_link> te pulti juaj { -brand-mozilla-monitor }.  Do t’ju udhëheqim përmes hapave të nevojshëm për ta zgjidhur.
+email-breach-alert-all-next-steps-button-resolve-breach-on-dashboard = Zgjidheni shkeljen te pulti
+email-breach-alert-faqs-title = PBR
+email-breach-alert-faq-qn-1 = Pse më erdhi kjo?
+email-breach-alert-faq-ans-1 = Jeni regjistruar për sinjalizime shkeljesh të dhënash. <link_to_settings>Përditësoni parapëlqimet tuaja</link_to_settings> kurdo, te rregullimet.
+email-breach-alert-faq-qn-2 = Pse s’e njoh këtë shoqëri apo sajt?
