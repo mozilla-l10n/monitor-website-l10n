@@ -2,6 +2,7 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
+academic-records = Anale akademike
 account-balances = Llogari bankare
 address-book-contacts = Kontakte libri adresash
 age-groups = Grupe moshash
@@ -33,6 +34,7 @@ comments = Komente
 company-names = Emra shoqërish
 credit-card-cvv = CVV karte krediti
 credit-cards = Karta krediti
+credit-scores = Pikë krediti
 credit-status-information = Informacion gjendjeje krediti
 cryptocurrency-wallet-addresses = Adresa kuletash kriptomonedhash
 cryptocurrency-wallet-hashes = Hashe portofolash kriptomonedhash
@@ -114,6 +116,7 @@ other-data-class = Të tjera
 parenting-plans = Shpajtimi dështoi
 partial-credit-card-data = Të dhëna të pjesshme karte krediti
 partial-dates-of-birth = Datëlindje të pjesshme
+partial-government-issued-ids = Dokumente të pjesshëm identifikimi të lëshuar nga qeveria
 partial-phone-numbers = Numra telefoni të pjesshëm
 passport-numbers = Numra pasaportash
 password-hints = Ndihmëza fjalëkalimesh
